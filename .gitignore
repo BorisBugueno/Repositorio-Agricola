@@ -1,0 +1,15 @@
+# Datos subidos por usuarios (no versionar contenido del repositorio)
+data/uploads/*
+!data/uploads/.gitkeep
+data/repositorio.json
+data/historial.jsonl
+
+# Secretos
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
